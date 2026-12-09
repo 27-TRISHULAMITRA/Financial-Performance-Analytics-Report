@@ -1,6 +1,6 @@
 # 💰 **Financial Performance Analytics Report: Profitability, Budget Control & Productivity**
 
-> **Role:** Senior Data Analyst, Financial Analytics
+> **Role:** Data Analyst, Financial Analytics Consultant
 > **Industry:** Finance
 > **Tools:** Excel · SQL (MySQL) · Python · Statistics · Power BI
 
